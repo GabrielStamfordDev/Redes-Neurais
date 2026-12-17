@@ -1,0 +1,50 @@
+# === Pastas específicas do projeto ===
+Projeto_Churn/Projeto_Marques/
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# === Ambientes Virtuais ===
+.venv/
+venv/
+env/
+ENV/
+
+# === Jupyter Notebook ===
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# === Variáveis de Ambiente / Credenciais ===
+.env
+.env.*
+
+# === Pesos e Checkpoints de Treinamento ===
+*.ckpt
+*.pt
+*.pth
+*.h5
+*.onnx
+catboost_info/
+lightning_logs/
+wandb/
+
+# === IDEs e Editores ===
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# === Sistema Operacional (Windows / macOS) e Office ===
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*.docx
+~$*.pptx
+~$*.xlsx

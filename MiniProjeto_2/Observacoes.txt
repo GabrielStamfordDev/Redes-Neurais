@@ -1,0 +1,3 @@
+1- 80% Treinamento + Validação; 20% Teste
+2- Rodar primeiro o modelo somente com Close e depois com as demais features
+3- Além do MSE, RMSE e métricas similares, considerar também a POCID (Position of Chance in Direction), que permite computar acertos na previsão de subida/queda na cotação; 
